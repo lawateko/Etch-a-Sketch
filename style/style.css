@@ -1,21 +1,59 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* to centering container */
 .main {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 90vh;
+  height: 67vh;
 }
 
 .container {
   display: flex;
   flex-wrap: wrap;
-  gap: 1px;
-  width: 300px;
-  height: 300px;
+  width: 420px;
+  height: 420px;
   background-color: #fefefe;
-  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 9px 12px;
+  border: solid #383838 1px;
 }
 
 .myGrid {
   box-sizing: border-box;
-  border: solid black 1px;
+  border: solid rgb(210, 210, 210) 1px;
+}
+
+.heading {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  text-align: center;
+  margin: 20px 0 0 0;
+}
+
+.btn-container {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.btn-container .button-style {
+  border: none;
+  padding: 8px 25px;
+  border-radius: 8px;
+  background-color: rgb(62, 127, 184);
+  color: white;
+}
+
+.btn-container .button-style:hover{
+  background-color: rgb(43, 108, 164);
+}
+
+.input-style{
+  margin-right: 10px;
+  padding: 7px 5px;
+  border: 1px solid #cccaca;
+  border-radius: 8px;
 }
